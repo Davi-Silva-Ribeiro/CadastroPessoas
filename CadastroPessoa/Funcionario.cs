@@ -11,7 +11,7 @@ namespace CadastroPessoa
         public decimal Salario;
 
         public Funcionario(string nome, int idade, decimal salario)
-            : base(nome, idade)
+    : base(nome, idade)
         {
             Salario = salario;
         }

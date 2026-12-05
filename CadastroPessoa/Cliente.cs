@@ -11,7 +11,7 @@ namespace CadastroPessoa
         public string CodigoCliente;
 
         public Cliente(string nome, int idade, string codigoCliente)
-            : base(nome, idade)
+    : base(nome, idade)
         {
             CodigoCliente = codigoCliente;
         }
