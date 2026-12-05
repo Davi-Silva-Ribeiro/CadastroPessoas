@@ -6,10 +6,33 @@ using System.Threading.Tasks;
 
 namespace CadastroPessoa
 {
-    internal class Program
+
+    using System;
+
+    namespace CadastroPessoas
     {
-        static void Main(string[] args)
+        internal class Program
         {
+            static void Main(string[] args)
+            {
+                Cliente cliente = new Cliente("João", 20, "001");
+
+                Funcionario funcionario = new Funcionario("Maria", 30, 2500);
+
+                Gerente gerente = new Gerente("Carlos", 40, 5000, "TI");
+
+                Console.WriteLine("=== CLIENTE ===");
+                cliente.Apresentar();
+
+                Console.WriteLine("\n=== FUNCIONÁRIO ===");
+                funcionario.ExibirDadosFuncionario();
+
+                Console.WriteLine("\n=== GERENTE ===");
+                gerente.ExibirDadosGerente();
+
+                Console.ReadLine();
+            }
         }
     }
+
 }
