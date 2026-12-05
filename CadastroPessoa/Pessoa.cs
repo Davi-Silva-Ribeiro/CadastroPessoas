@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace CadastroPessoa
 {
-    public class Pessoa
+    public abstract class Pessoa
     {
         public string Nome;
         public int Idade;
